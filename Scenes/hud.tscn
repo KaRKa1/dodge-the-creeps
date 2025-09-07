@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://b42pqc0gd50u6"]
 
-[ext_resource type="Script" uid="uid://c28wd1pwuei22" path="res://hud.gd" id="1_64ctp"]
-[ext_resource type="FontFile" uid="uid://cju0dx78cqinx" path="res://fonts/Xolonium-Regular.ttf" id="2_8sq4i"]
+[ext_resource type="Script" uid="uid://c28wd1pwuei22" path="res://Scripts/hud.gd" id="1_64ctp"]
+[ext_resource type="FontFile" uid="uid://cju0dx78cqinx" path="res://_Imported/fonts/Xolonium-Regular.ttf" id="2_8sq4i"]
 
 [sub_resource type="InputEventKey" id="InputEventKey_64ctp"]
 device = -1
